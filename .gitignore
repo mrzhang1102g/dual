@@ -1,0 +1,26 @@
+# 忽略IDE相关文件
+.idea/
+.vscode/
+
+# 忽略模型权重和检查点
+checkpoints/
+weights/
+
+# 忽略实验结果
+results/
+test_results/
+exp/
+
+# 忽略数据集（如果有的话）
+dataset/
+
+# 忽略Python编译文件
+__pycache__/
+*.pyc
+
+# 忽略操作系统相关文件
+.DS_Store
+Thumbs.db
+
+# 忽略其他可能不需要的文件
+"示例数据"/
