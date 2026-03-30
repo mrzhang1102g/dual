@@ -2,16 +2,29 @@
 .idea/
 .vscode/
 
-# 忽略模型权重和检查点
-checkpoints/
-weights/
+# checkpoints: 保留文件夹结构，忽略模型数据
+checkpoints/*
+!checkpoints/*/
+checkpoints/*/*
+!checkpoints/*/.gitkeep
+
+# weights: 保留文件夹结构，忽略模型数据
+weights/bert-base-uncased/*
+!weights/bert-base-uncased/.gitkeep
+weights/gpt2/*
+!weights/gpt2/.gitkeep
+
+# 根目录ipynb文件不提交
+*.ipynb
+
+# 忽略PDF文件
+*.pdf
 
 # 忽略实验结果
 results/
 test_results/
-exp/
 
-# 忽略数据集（如果有的话）
+# 忽略数据集（太大）
 dataset/
 
 # 忽略Python编译文件
@@ -24,3 +37,4 @@ Thumbs.db
 
 # 忽略其他可能不需要的文件
 "示例数据"/
+"其他代码"/
